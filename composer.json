@@ -1,0 +1,17 @@
+{
+    "name": "tarea4/composer-demo",
+    "description": "Demo de Composer",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Usuario",
+            "email": "ivanonofre@example.com"
+        }
+    ],
+    "require": {}
+}
